@@ -1,187 +1,187 @@
 {
-  "generated_at": "2026-10-18T03:14:43+00:00",
+  "generated_at": "2026-12-06T03:10:05+00:00",
   "countries": [
     {
       "code": "AT",
       "name": "Austria",
       "file": "countries/AT.geojson",
       "count": 36468,
-      "updated_at": "2026-10-18T03:14:43+00:00"
+      "stale": true
     },
     {
       "code": "BE",
       "name": "Belgium",
       "file": "countries/BE.geojson",
-      "count": 24567,
-      "updated_at": "2026-10-18T03:14:43+00:00"
+      "count": 24933,
+      "updated_at": "2026-12-06T03:10:05+00:00"
     },
     {
       "code": "BG",
       "name": "Bulgaria",
       "file": "countries/BG.geojson",
-      "count": 5408,
-      "updated_at": "2026-10-18T03:14:43+00:00"
+      "count": 5436,
+      "updated_at": "2026-12-06T03:10:05+00:00"
     },
     {
       "code": "HR",
       "name": "Croatia",
       "file": "countries/HR.geojson",
-      "count": 5596,
-      "updated_at": "2026-10-18T03:14:43+00:00"
+      "count": 5703,
+      "updated_at": "2026-12-06T03:10:05+00:00"
     },
     {
       "code": "CY",
       "name": "Cyprus",
       "file": "countries/CY.geojson",
-      "count": 1048,
-      "updated_at": "2026-10-18T03:14:43+00:00"
+      "count": 1053,
+      "updated_at": "2026-12-06T03:10:05+00:00"
     },
     {
       "code": "CZ",
       "name": "Czechia",
       "file": "countries/CZ.geojson",
-      "count": 86353,
-      "updated_at": "2026-10-18T03:14:43+00:00"
+      "count": 86820,
+      "updated_at": "2026-12-06T03:10:05+00:00"
     },
     {
       "code": "DK",
       "name": "Denmark",
       "file": "countries/DK.geojson",
-      "count": 14640,
-      "updated_at": "2026-10-18T03:14:43+00:00"
+      "count": 14683,
+      "updated_at": "2026-12-06T03:10:05+00:00"
     },
     {
       "code": "EE",
       "name": "Estonia",
       "file": "countries/EE.geojson",
-      "count": 2547,
-      "updated_at": "2026-10-18T03:14:43+00:00"
+      "count": 2557,
+      "updated_at": "2026-12-06T03:10:05+00:00"
     },
     {
       "code": "FI",
       "name": "Finland",
       "file": "countries/FI.geojson",
-      "count": 8827,
-      "updated_at": "2026-10-18T03:14:43+00:00"
+      "count": 8896,
+      "updated_at": "2026-12-06T03:10:05+00:00"
     },
     {
       "code": "FR",
       "name": "France",
       "file": "countries/FR.geojson",
-      "count": 0,
-      "stale": true
+      "count": 147093,
+      "updated_at": "2026-12-06T03:10:05+00:00"
     },
     {
       "code": "DE",
       "name": "Germany",
       "file": "countries/DE.geojson",
       "count": 0,
-      "stale": true
+      "updated_at": "2026-12-06T03:10:05+00:00"
     },
     {
       "code": "GR",
       "name": "Greece",
       "file": "countries/GR.geojson",
-      "count": 10843,
-      "updated_at": "2026-10-18T03:14:43+00:00"
+      "count": 11109,
+      "updated_at": "2026-12-06T03:10:05+00:00"
     },
     {
       "code": "HU",
       "name": "Hungary",
       "file": "countries/HU.geojson",
-      "count": 21816,
-      "stale": true
+      "count": 22057,
+      "updated_at": "2026-12-06T03:10:05+00:00"
     },
     {
       "code": "IE",
       "name": "Ireland",
       "file": "countries/IE.geojson",
-      "count": 14586,
-      "updated_at": "2026-10-18T03:14:43+00:00"
+      "count": 15065,
+      "updated_at": "2026-12-06T03:10:05+00:00"
     },
     {
       "code": "IT",
       "name": "Italy",
       "file": "countries/IT.geojson",
-      "count": 81407,
-      "stale": true
+      "count": 82579,
+      "updated_at": "2026-12-06T03:10:05+00:00"
     },
     {
       "code": "LV",
       "name": "Latvia",
       "file": "countries/LV.geojson",
-      "count": 0,
-      "updated_at": "2026-10-18T03:14:43+00:00"
+      "count": 3816,
+      "updated_at": "2026-12-06T03:10:05+00:00"
     },
     {
       "code": "LT",
       "name": "Lithuania",
       "file": "countries/LT.geojson",
       "count": 0,
-      "updated_at": "2026-10-18T03:14:43+00:00"
+      "updated_at": "2026-12-06T03:10:05+00:00"
     },
     {
       "code": "LU",
       "name": "Luxembourg",
       "file": "countries/LU.geojson",
-      "count": 1863,
-      "stale": true
+      "count": 1883,
+      "updated_at": "2026-12-06T03:10:05+00:00"
     },
     {
       "code": "MT",
       "name": "Malta",
       "file": "countries/MT.geojson",
       "count": 731,
-      "stale": true
+      "updated_at": "2026-12-06T03:10:05+00:00"
     },
     {
       "code": "NL",
       "name": "Netherlands",
       "file": "countries/NL.geojson",
-      "count": 25186,
-      "updated_at": "2026-10-18T03:14:43+00:00"
+      "count": 417,
+      "updated_at": "2026-12-06T03:10:05+00:00"
     },
     {
       "code": "PL",
       "name": "Poland",
       "file": "countries/PL.geojson",
-      "count": 0,
-      "updated_at": "2026-10-18T03:14:43+00:00"
+      "count": 64904,
+      "updated_at": "2026-12-06T03:10:05+00:00"
     },
     {
       "code": "PT",
       "name": "Portugal",
       "file": "countries/PT.geojson",
-      "count": 16771,
-      "updated_at": "2026-10-18T03:14:43+00:00"
+      "count": 17556,
+      "updated_at": "2026-12-06T03:10:05+00:00"
     },
     {
       "code": "RO",
       "name": "Romania",
       "file": "countries/RO.geojson",
-      "count": 8389,
-      "updated_at": "2026-10-18T03:14:43+00:00"
+      "count": 8694,
+      "updated_at": "2026-12-06T03:10:05+00:00"
     },
     {
       "code": "SK",
       "name": "Slovakia",
       "file": "countries/SK.geojson",
-      "count": 15649,
-      "stale": true
+      "count": 16102,
+      "updated_at": "2026-12-06T03:10:05+00:00"
     },
     {
       "code": "SI",
       "name": "Slovenia",
       "file": "countries/SI.geojson",
-      "count": 0,
-      "updated_at": "2026-10-18T03:14:43+00:00"
+      "count": 5146,
+      "updated_at": "2026-12-06T03:10:05+00:00"
     },
     {
       "code": "ES",
       "name": "Spain",
       "file": "countries/ES.geojson",
-      "count": 64593,
-      "updated_at": "2026-10-18T03:14:43+00:00"
+      "count": 68442,
+      "updated_at": "2026-12-06T03:10:05+00:00"
     },
     {
       "code": "SE",
@@ -202,7 +202,7 @@
       "name": "Switzerland",
       "file": "countries/CH.geojson",
       "count": 0,
-      "updated_at": "2026-10-18T03:14:43+00:00"
+      "stale": true
     },
     {
       "code": "NO",
